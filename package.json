@@ -14,9 +14,9 @@
     "format": "biome check --write ."
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.11",
     "@types/node": "^26.6.6",
-    "turbo": "^2.11.13",
-    "typescript": "^7.0.2"
+    "turbo": "^2.11.17",
+    "typescript": "^7.1.2"
   }
 }
